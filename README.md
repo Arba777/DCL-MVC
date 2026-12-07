@@ -1,4 +1,4 @@
-# DCLMVC
+# DCL-MVC
 This is the code for DCL-MVC
 
 data：cifar10
